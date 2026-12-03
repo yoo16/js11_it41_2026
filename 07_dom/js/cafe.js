@@ -45,8 +45,9 @@ function animationText(text) {
         // TODO: 現在の文字インデックスが、文字数より小さければ、アニメーションテキスト継続
         // 1. 条件: index が text.length より小さい
         // 2. animationTextDelay ミリ秒後に displayNextChar() を実行: setTimeout()
-        if (false) {
+        if (index < text.length) {
             // setTimeout(...)
+            setTimeout(() => displayNextChar(), 200)
         } else {
             // 初回背景画像表示
             switchBackground();
