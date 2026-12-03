@@ -81,9 +81,11 @@ function highlightAll() {
 function highlightSelector(selector) {
     clearFruits();
     // CSS と同じ書き方で指定できる
+    // selector には #lastFluit が渡される想定
     // TODO: querySelector(selector) の結果を、変数 target に代入
-    const target = {}
+    const target = document.querySelector(selector)
     // TODO: target.style.backgroundColor に SELECTED_COLOR を代入
+    target.style.backgroundColor = SELECTED_COLOR;
 }
 
 // 5. 選択を解除
