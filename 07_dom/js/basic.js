@@ -27,14 +27,16 @@ const htmlBox = document.getElementById("htmlBox");
 
 // タグを含む文字列
 const tagString = "<strong>太字</strong>の文字";
+// const tagString = "<button onclick=\"alert('XSS')\">クリック</button>";
 
 function showTagString() {
     // TODO: textContent: タグも「ただの文字」として表示される
     // textBox.textContent に tagString を代入
+    textBox.textContent = tagString
 
     // TODO: innerHTML: タグとして解釈され、太字になる
     // htmlBox.innerHTML に tagString を代入
-
+    htmlBox.innerHTML = tagString
 }
 
 function clearBoxes() {
