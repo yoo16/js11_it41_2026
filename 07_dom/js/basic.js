@@ -54,7 +54,8 @@ function highlightFirst() {
     const first = document.querySelector(".fruit")
     // TODO: スタイルの背景色を変更
     // first.style.backgroundColor に selectedColor を代入
-    first.style.backgroundColor = SELECTED_COLOR
+    // first.style.backgroundColor = SELECTED_COLOR
+    first.style.backgroundColor = "#fde68a";
 }
 
 // 3-2. querySelectorAll() で複数取得してハイライト
@@ -62,7 +63,7 @@ function highlightAll() {
     clearFruits();
     // 見つかったすべてを取得（複数）
     // TODO: querySelectorAll(".fruit") の結果を、変数 fruits に代入
-    const fruits = []
+    const fruits = document.querySelectorAll(".fruit")
 
     // fruits を繰り返し
     fruits.forEach((fruit) => {
@@ -73,6 +74,7 @@ function highlightAll() {
     // 見つかった数を表示
     const message = `${fruits.length} 件`;
     // TODO: id="fruitCount" の textContent に message を代入
+    document.getElementById('fruitCount').textContent = message;
 }
 
 // 4. CSS セレクタで指定してハイライト
