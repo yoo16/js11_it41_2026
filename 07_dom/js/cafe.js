@@ -47,7 +47,7 @@ function animationText(text) {
         // 2. animationTextDelay ミリ秒後に displayNextChar() を実行: setTimeout()
         if (index < text.length) {
             // setTimeout(...)
-            setTimeout(() => displayNextChar(), 200)
+            setTimeout(() => displayNextChar(), animationTextDelay)
         } else {
             // 初回背景画像表示
             switchBackground();
