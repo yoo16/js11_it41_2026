@@ -70,18 +70,22 @@ function switchBackground() {
     let image = document.createElement('img')
 
     // TODO: Imageオブジェクトに配列 images の画像パス設定: image.src
+    image.src = images[imageIndex]
 
     // 画像がロードされたら実行
     image.onload = () => {
         // TODO: backgroundImage のフェードアウト: style.opacity
+        backgroundImage.style.opacity = 0
 
         // フェードインで画像表示
         setTimeout(() => {
             copyElement.classList.add("text-white");
 
             // TODO: backgroundImageの src 更新
+            backgroundImage.src = images[imageIndex]
 
             // TODO: backgroundImage のフェードイン: style.opacity
+            backgroundImage.style.opacity = 1
         }, fadeInTime);
     };
 }
