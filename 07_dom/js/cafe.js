@@ -29,13 +29,16 @@ function animationText(text) {
     let index = 0;
     function displayNextChar() {
         // TODO: spanタグ作成 createElement()
+        let span = document.createElement("span")
 
         // TODO: spanに、text の index番目の文字を設定
+        span.textContent = text[index]
 
         // TODO: class=fade-in を設定: classList.add()
+        span.classList.add("fade-in")
 
         // TODO: copyElement に spanタグを追加: appendChild()
-
+        copyElement.appendChild(span)
 
         // 文字インデックスを増やす
         index++;
