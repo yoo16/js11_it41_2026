@@ -9,7 +9,7 @@ let count = 0;
 
 // イベント名と、実行する関数を登録する
 // TODO: countButton に "click" イベントを登録
-countButton.addEventListener("", () => {
+countButton.addEventListener("click", () => {
     count++;
     counterText.textContent = count;
 });
