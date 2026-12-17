@@ -16,8 +16,10 @@ countButton.addEventListener("click", () => {
 
 
 // TODO: resetButton に addEventListener() を追加し "click" イベントを登録
-count = 0;
-counterText.textContent = count;
+resetButton.addEventListener("click", () => {
+    count = 0;
+    counterText.textContent = count;
+})
 
 
 // ===========================
